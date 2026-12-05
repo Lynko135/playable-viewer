@@ -233,5 +233,82 @@
     "name": "Bubble pible",
     "html": "/playables/BubblePible.html",
     "icon": "/playables/BubblePible.jpg"
+  },
+  {
+    "id": 101,
+    "sortOrder": 99.5,
+    "name": "Brick Smash",
+    "html": "/playables/BrickSmash.html",
+    "icon": "/playables/BrickSmash.jpg"
+  },
+  {
+    "id": 102,
+    "sortOrder": 98.5,
+    "name": "Cryptogram — Departure Board",
+    "html": "/playables/CryptogramDepartureBoard.html",
+    "icon": "/playables/CryptogramDepartureBoard.jpg"
+  },
+  {
+    "id": 103,
+    "sortOrder": 97.5,
+    "name": "Pop Fest — Cage Rescue",
+    "html": "/playables/PopFestCageRescue.html",
+    "icon": "/playables/PopFestCageRescue.jpg"
+  },
+  {
+    "id": 104,
+    "sortOrder": 96.5,
+    "name": "Angry Slash",
+    "html": "/playables/AngrySlashLaunch.html",
+    "icon": "/playables/AngrySlashLaunch.jpg"
+  },
+  {
+    "id": 105,
+    "sortOrder": 95.5,
+    "name": "Angry Smash — Pirate Slice",
+    "html": "/playables/AngrySmashPirateSlice.html",
+    "icon": "/playables/AngrySmashPirateSlice.jpg"
+  },
+  {
+    "id": 106,
+    "sortOrder": 94.5,
+    "name": "Spades — Lucky Card",
+    "html": "/playables/SpadesLuckyCard.html",
+    "icon": "/playables/SpadesLuckyCard.jpg"
+  },
+  {
+    "id": 107,
+    "sortOrder": 93.5,
+    "name": "Angry Slash — Bamboo & Fruits",
+    "html": "/playables/AngrySlashBambooAndFruits.html",
+    "icon": "/playables/AngrySlashBambooAndFruits.jpg"
+  },
+  {
+    "id": 108,
+    "sortOrder": 92.5,
+    "name": "Angry Smash — Ball Feeder",
+    "html": "/playables/AngrySmashBallFeeder.html",
+    "icon": "/playables/AngrySmashBallFeeder.jpg"
+  },
+  {
+    "id": 109,
+    "sortOrder": 91.5,
+    "name": "Angry Smash — Rival Duel",
+    "html": "/playables/AngrySmashRivalDuel.html",
+    "icon": "/playables/AngrySmashRivalDuel.jpg"
+  },
+  {
+    "id": 110,
+    "sortOrder": 90.5,
+    "name": "Sushi Flow — Conveyor Sort",
+    "html": "/playables/SushiFlowConveyorSort.html",
+    "icon": "/playables/SushiFlowConveyorSort.jpg"
+  },
+  {
+    "id": 111,
+    "sortOrder": 89.5,
+    "name": "Flip or Hold",
+    "html": "/playables/FlipOrHoldRules.html",
+    "icon": "/playables/FlipOrHoldRules.jpg"
   }
 ]

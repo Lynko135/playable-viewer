@@ -3,5 +3,6 @@ import type { Playable } from '../types'
 // добавил запись в playables.json → пересборка (или HMR в dev) подхватит.
 import raw from '../../playables.json'
 
-// Сортировка по убыванию id: у кого число больше — тот выше в гриде.
-export const playables = (raw as Playable[]).slice().sort((a, b) => b.id - a.id)
+export const playables = (raw as Playable[])
+  .slice()
+  .sort((a, b) => (b.sortOrder ?? b.id) - (a.sortOrder ?? a.id) || b.id - a.id)
